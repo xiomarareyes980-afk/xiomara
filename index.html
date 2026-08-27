@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frutos Secos - Tienda Online</title>
+    <!-- Tipografía Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO / NAVEGACIÓN -->
+    <header>
+        <div class="header-container">
+            <h1 class="logo">🥜 FRUTOS SECOS</h1>
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#categorias">Categorías</a>
+                <a href="#productos">Productos</a>
+                <a href="#ofertas">Ofertas</a>
+                <a href="#delivery">Delivery</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- INICIO (HERO SECTION) -->
+    <section id="inicio" class="inicio">
+        <div class="inicio-contenido">
+            <h2>Los mejores frutos secos de calidad premium</h2>
+            <p>Productos 100% naturales, saludables y frescos directos a tu mesa.</p>
+            <a href="#productos" class="boton">Ver productos</a>
+        </div>
+    </section>
+
+    <!-- CATEGORÍAS -->
+    <section id="categorias" class="categorias">
+        <h2 class="titulo-seccion">Nuestras categorías</h2>
+        <div class="categorias-contenedor">
+            <div class="categoria">
+                <div class="emoji">
+                    <img src="imagenes/almendras.png" alt="Almendras">
+                </div>
+                <h3>Almendras</h3>
+                <p>Almendras naturales</p>
+            </div>
+            <div class="categoria">
+                <div class="emoji">
+                    <img src="imagenes/nuts.png" alt="Nueces">
+                </div>
+                <h3>Nueces</h3>
+                <p>Nueces seleccionadas</p>
+            </div>
+            <div class="categoria">
+                <div class="emoji">
+                    <img src="imagenes/pistachos.png" alt="Pistachos">
+                </div>
+                <h3>Pistachos</h3>
+                <p>Pistachos tostados</p>
+            </div>
+            <div class="categoria">
+                <div class="emoji">
+                    <img src="imagenes/mixto.png" alt="Frutas secas">
+                </div>
+                <h3>Frutas secas</h3>
+                <p>Frutas deshidratadas</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos" class="productos">
+        <h2 class="titulo-seccion">Nuestros productos</h2>
+        <div class="productos-contenedor">
+
+            <!-- PRODUCTO 1 -->
+            <div class="producto">
+                <div class="producto-imagen">
+                    <img src="imagenes/almendras.png" alt="Almendras">
+                </div>
+                <h3>Almendras</h3>
+                <p>Almendras naturales 500g</p>
+                <h4 class="precio">S/ 12.00</h4>
+                <button class="btn-agregar" onclick="agregarCarrito('Almendras', 12)">Agregar al carrito</button>
+            </div>
+
+            <!-- PRODUCTO 2 -->
+            <div class="producto">
+                <div class="producto-imagen">
+                    <img src="imagenes/nuts.png" alt="Nueces">
+                </div>
+                <h3>Nueces</h3>
+                <p>Nueces seleccionadas 500g</p>
+                <h4 class="precio">S/ 15.00</h4>
+                <button class="btn-agregar" onclick="agregarCarrito('Nueces', 15)">Agregar al carrito</button>
+            </div>
+
+            <!-- PRODUCTO 3 -->
+            <div class="producto">
+                <div class="producto-imagen">
+                    <img src="imagenes/pistachos.png" alt="Pistachos">
+                </div>
+                <h3>Pistachos</h3>
+                <p>Pistachos tostados 250g</p>
+                <h4 class="precio">S/ 18.00</h4>
+                <button class="btn-agregar" onclick="agregarCarrito('Pistachos', 18)">Agregar al carrito</button>
+            </div>
+
+            <!-- PRODUCTO 4 -->
+            <div class="producto">
+                <div class="producto-imagen">
+                    <img src="imagenes/pasas.png" alt="Pasas">
+                </div>
+                <h3>Pasas</h3>
+                <p>Pasas naturales 500g</p>
+                <h4 class="precio">S/ 8.00</h4>
+                <button class="btn-agregar" onclick="agregarCarrito('Pasas', 8)">Agregar al carrito</button>
+            </div>
+
+            <!-- PRODUCTO 5 -->
+            <div class="producto">
+                <div class="producto-imagen">
+                    <img src="imagenes/arandano.png" alt="Arándanos secos">
+                </div>
+                <h3>Arándanos secos</h3>
+                <p>Arándanos deshidratados</p>
+                <h4 class="precio">S/ 14.00</h4>
+                <button class="btn-agregar" onclick="agregarCarrito('Arándanos', 14)">Agregar al carrito</button>
+            </div>
+
+            <!-- PRODUCTO 6 -->
+            <div class="producto">
+                <div class="producto-imagen">
+                    <img src="imagenes/mango.png" alt="Mango deshidratado">
+                </div>
+                <h3>Mango deshidratado</h3>
+                <p>Mango natural deshidratado</p>
+                <h4 class="precio">S/ 13.00</h4>
+                <button class="btn-agregar" onclick="agregarCarrito('Mango deshidratado', 13)">Agregar al carrito</button>
+            </div>
+
+            <!-- PRODUCTO 7 -->
+            <div class="producto">
+                <div class="producto-imagen">
+                    <img src="imagenes/coco.png" alt="Coco seco">
+                </div>
+                <h3>Coco seco</h3>
+                <p>Coco deshidratado</p>
+                <h4 class="precio">S/ 10.00</h4>
+                <button class="btn-agregar" onclick="agregarCarrito('Coco seco', 10)">Agregar al carrito</button>
+            </div>
+
+            <!-- PRODUCTO 8 -->
+            <div class="producto">
+                <div class="producto-imagen">
+                    <img src="imagenes/mix frutos secos.png" alt="Mix de frutos secos">
+                </div>
+                <h3>Mix saludable</h3>
+                <p>Mix de frutos secos 500g</p>
+                <h4 class="precio">S/ 20.00</h4>
+                <button class="btn-agregar" onclick="agregarCarrito('Mix saludable', 20)">Agregar al carrito</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section id="ofertas" class="oferta">
+        <div class="oferta-card">
+            <h2>🔥 OFERTA ESPECIAL 🔥</h2>
+            <p>Compra nuestro Mix Saludable con 20% de descuento.</p>
+            <p class="precio-antes">Antes: <del>S/ 25.00</del></p>
+            <p class="precio-ahora">Ahora: S/ 20.00</p>
+            <button class="boton" onclick="agregarCarrito('Mix saludable en oferta', 20)">Comprar oferta</button>
+        </div>
+    </section>
+
+    <!-- DELIVERY Y FORMULARIO -->
+    <section id="delivery" class="delivery">
+        <h2 class="titulo-seccion">🚚 Servicio de Delivery</h2>
+        <p class="delivery-introduccion">Recibe tus frutos secos directamente en tu domicilio de manera rápida y segura.</p>
+
+        <div class="delivery-contenedor">
+            <div class="delivery-card">
+                <div class="delivery-icono">🛵</div>
+                <h3>Delivery estándar</h3>
+                <p>Entrega a domicilio dentro de Lima.</p>
+                <div class="delivery-precio">S/ 5.00</div>
+            </div>
+            <div class="delivery-card">
+                <div class="delivery-icono">📦</div>
+                <h3>Delivery programado</h3>
+                <p>Elige el día y horario para recibir tu pedido.</p>
+                <div class="delivery-precio">S/ 8.00</div>
+            </div>
+            <div class="delivery-card">
+                <div class="delivery-icono">🏪</div>
+                <h3>Recojo en tienda</h3>
+                <p>Recoge tu pedido personalmente en nuestra tienda.</p>
+                <div class="delivery-precio">GRATIS</div>
+            </div>
+        </div>
+
+        <div class="formulario-pedido">
+            <h3>📝 Datos para tu pedido</h3>
+            <label for="nombreCliente">Nombre completo</label>
+            <input type="text" id="nombreCliente" placeholder="Escribe tu nombre">
+
+            <label for="telefonoCliente">Teléfono</label>
+            <input type="tel" id="telefonoCliente" placeholder="Ej: 987654321">
+
+            <label for="distritoCliente">Distrito</label>
+            <input type="text" id="distritoCliente" placeholder="Escribe tu distrito">
+
+            <label for="direccionCliente">Dirección</label>
+            <input type="text" id="direccionCliente" placeholder="Escribe tu dirección">
+
+            <label for="tipoDelivery">Tipo de entrega</label>
+            <select id="tipoDelivery" onchange="cambiarDelivery()">
+                <option value="5">Delivery estándar - S/ 5.00</option>
+                <option value="8">Delivery programado - S/ 8.00</option>
+                <option value="0">Recojo en tienda - GRATIS</option>
+            </select>
+
+            <div class="total-pedido">
+                Total del pedido: <span id="totalFinal">S/ 0.00</span>
+            </div>
+
+            <button class="whatsapp" onclick="enviarPedidoWhatsApp()">📱 Pedir por WhatsApp</button>
+        </div>
+    </section>
+
+    <!-- CARRITO -->
+    <section class="carrito">
+        <h2 class="titulo-seccion">🛒 Mi carrito</h2>
+        <div id="listaCarrito">
+            <p>Tu carrito está vacío.</p>
+        </div>
+        <div class="total-carrito">
+            <h3>Total Productos: S/ <span id="total">0.00</span></h3>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+        <h2 class="titulo-seccion">Contáctanos</h2>
+        <p>¿Tienes dudas o deseas realizar una consulta especial?</p>
+        <div class="contacto-info">
+            <p>📱 <strong>WhatsApp:</strong> 987 654 321</p>
+            <p>📧 <strong>Email:</strong> frutossecos@gmail.com</p>
+            <p>📍 <strong>Ubicación:</strong> Lima, Perú</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>🥜 FRUTOS SECOS</h3>
+        <p>Productos naturales para una alimentación saludable.</p>
+        <p class="copyright">&copy; 2026 Frutos Secos. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
